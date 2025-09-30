@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<settings>
+  <servers>
+    <!--server>
+      <id>Exchange2</id>
+		<username>~~~Client~~~</username>
+		<password>13~?~111</password>
+    </server-->
+    <!--server>
+		<id>anypoint-exchange-v3</id>
+		<username>GayathriSep16_25</username>
+		<password>Pinky2607&amp;</password>
+    </server-->
+	<!--server>  
+		<id>anypoint-exchange-v3</id>
+		<username>~~~Client~~~</username>
+		<password>370062a78260486b804bd7b10e8c4efb~?~5EBf162f277341cdaF7B4C2e5a1a4f17</password>
+	</server-->
+	<server>  
+		<id>anypoint-exchange-v3</id>
+		<username>~~~Client~~~</username>
+		<password>76f002fff9c041d78a663b0a26bc008f~?~a8055e977df843bCB9fFB5683E52A9BA</password>
+	</server>
+	<!--server>
+		<id>anypoint-exchange-v3</id>
+		<username>Indrajith-Katta-ADT</username>
+		<password>Mule!234567890</password>
+	</server>-->
+	<!--server>
+		<id>anypoint-exchange-v3</id>
+		<username>Sathwik_June14</username>
+		<password>Bl@ckB@ckB@t#2024</password>
+	</server-->
+  </servers>
+
+  <pluginGroups>
+    <pluginGroup>org.mule.tools</pluginGroup>
+  </pluginGroups>
+
+  <profiles>
+    <profile>
+      <id>mule-extra-repos</id>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
+
+      <repositories>
+        <repository>
+          <id>mule-public</id>
+          <url>https://repository.mulesoft.org/nexus/content/repositories/public</url>
+        </repository>
+		<repository>
+			<id>anypoint-exchange-v3</id>
+			<name>Anypoint Exchange</name>
+			<url>https://maven.anypoint.mulesoft.com/api/v3/maven</url>
+			<layout>default</layout>
+		</repository>
+		<repository>
+			<id>mulesoft-releases</id>
+			<name>MuleSoft Releases Repository</name>
+			<url>https://repository.mulesoft.org/releases/</url>
+			<layout>default</layout>
+		</repository>
+      </repositories>
+
+      <pluginRepositories>
+        <pluginRepository>
+          <id>mule-public</id>
+          <url>https://repository.mulesoft.org/nexus/content/repositories/public</url>
+        </pluginRepository>
+		<pluginRepository>
+			<id>mulesoft-releases</id>
+			<name>MuleSoft Releases Repository</name>
+			<layout>default</layout>
+			<url>https://repository.mulesoft.org/releases/</url>
+			<snapshots>
+				<enabled>false</enabled>
+			</snapshots>
+		</pluginRepository>
+      </pluginRepositories>
+	  
+    </profile>
+   
+  </profiles>
+</settings>
